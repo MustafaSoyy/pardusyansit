@@ -7,17 +7,22 @@ DEB="$ROOT_DIR/dist/pardus-yansit_${VERSION}_all.deb"
 export TMPDIR="$ROOT_DIR/build/tmp"
 mkdir -p "$TMPDIR"
 
-bash -n \
+# Check each script independently: shell -n accepts one script file.
+for script in \
     "$ROOT_DIR/src/bin/pardus-yansit" \
     "$ROOT_DIR/src/bin/pardus-yansit-check" \
     "$ROOT_DIR/src/lib/enable-extension" \
     "$ROOT_DIR/scripts/build-deb.sh" \
-    "$ROOT_DIR/tests/test-package.sh"
+    "$ROOT_DIR/tests/test-package.sh"; do
+    bash -n "$script"
+done
 
-sh -n \
+for script in \
     "$ROOT_DIR/packaging/preinst" \
     "$ROOT_DIR/packaging/postinst" \
-    "$ROOT_DIR/packaging/postrm"
+    "$ROOT_DIR/packaging/postrm"; do
+    sh -n "$script"
+done
 
 node --input-type=module --check < "$ROOT_DIR/src/extension/extension.js"
 
