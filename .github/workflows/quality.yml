@@ -1,0 +1,22 @@
+name: Package quality checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-24.04
+    container: debian:13-slim
+    timeout-minutes: 15
+    steps:
+      - run: apt-get update && apt-get install -y --no-install-recommends ca-certificates git nodejs python3 dpkg-dev zip
+      - uses: actions/checkout@v4
+      - run: bash scripts/build-deb.sh
+      - run: bash tests/test-package.sh
