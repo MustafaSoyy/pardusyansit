@@ -80,9 +80,20 @@ gerekli bileşenleri grafik bir pencerede kontrol eder.
 | Miracast | Wi-Fi Direct destekli ağ kartı ve sürücü |
 | Chromecast | Bilgisayar ve hedef cihazın aynı ağda olması |
 
-> [!Önemli]
+> [!IMPORTANT]
 > Miracast desteği yalnızca yazılıma bağlı değildir. Kablosuz ağ kartının,
 > Linux sürücüsünün ve hedef ekranın Wi-Fi Direct desteği bulunmalıdır.
 > Pardus Yansıt desteklenmeyen donanıma yazılımsal olarak Wi-Fi Direct özelliği
 > kazandıramaz; sistem denetimi bu durumu kullanıcıya bildirir.
 
+
+## Bağlantı sorunlarını ayırt etme
+
+| Belirti | İlk kontrol |
+| --- | --- |
+| Yansıt kutucuğu görünmüyor | Oturumu kapatıp yeniden açın ve uygulama menüsünü kontrol edin. |
+| Chromecast listede yok | Alıcı ile bilgisayarın aynı ağda olduğunu doğrulayın. |
+| Miracast listede yok | Sistem Denetimi'nde Wi-Fi Direct desteğini kontrol edin. |
+| Bağlantı kuruluyor ama görüntü yok | Paylaşım penceresinde doğru ekranı seçip onayladığınızı kontrol edin. |
+
+Sorun devam ederse kullandığınız protokolü, GNOME sürümünü, oturum türünü ve hangi adımda durduğunuzu bildirin.
