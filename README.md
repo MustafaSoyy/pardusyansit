@@ -7,11 +7,11 @@
 
 [![Pardus 25](https://img.shields.io/badge/Pardus-25-009999?style=flat-square)](https://pardus.org.tr/)
 [![GNOME Shell](https://img.shields.io/badge/GNOME-45–49-4A86CF?style=flat-square&logo=gnome)](https://www.gnome.org/)
-[![Sürüm](https://img.shields.io/badge/sürüm-0.1.0-36C7C9?style=flat-square)](https://github.com/techasl7585/pardusyansit)
+[![Sürüm](https://img.shields.io/badge/sürüm-0.1.0-36C7C9?style=flat-square)](https://github.com/MustafaSoyy/pardusyansit)
 [![Lisans](https://img.shields.io/badge/lisans-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
-[![Paket testi](https://github.com/techasl7585/pardusyansit/actions/workflows/package-test.yml/badge.svg)](https://github.com/techasl7585/pardusyansit/actions/workflows/package-test.yml)
+[![Paket testi](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml/badge.svg)](https://github.com/MustafaSoyy/pardusyansit/actions/workflows/quality.yml)
 
-[**`.deb` paketini indir**](https://github.com/techasl7585/pardusyansit/raw/main/release/pardus-yansit_0.1.0_all.deb)
+[**Mevcut 0.1.0 `.deb` paketini indir**](https://github.com/MustafaSoyy/pardusyansit/raw/main/release/pardus-yansit_0.1.0_all.deb)
 
 </div>
 
@@ -46,7 +46,7 @@ desteğini kendisinin araştırması gerekmekte idi.
 
 ### 1. Paketi indirin
 
-[`pardus-yansit_0.1.0_all.deb` dosyasını indirin](https://github.com/techasl7585/pardusyansit/raw/main/release/pardus-yansit_0.1.0_all.deb).
+[`pardus-yansit_0.1.0_all.deb` dosyasını indirin](https://github.com/MustafaSoyy/pardusyansit/raw/main/release/pardus-yansit_0.1.0_all.deb).
 
 ### 2. Paketi kurun
 
