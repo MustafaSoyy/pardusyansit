@@ -3,6 +3,11 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 VERSION="$(tr -d '[:space:]' < "$ROOT_DIR/VERSION")"
+if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+([.+~:-][A-Za-z0-9]+)*$ ]]; then
+    printf 'Geçersiz paket sürümü: %s\n' "$VERSION" >&2
+    exit 1
+fi
+command -v dpkg-deb >/dev/null 2>&1 || { printf 'dpkg-deb bulunamadı.\n' >&2; exit 1; }
 PACKAGE_ROOT="$ROOT_DIR/build/pardus-yansit_${VERSION}_all"
 DIST_DIR="$ROOT_DIR/dist"
 EXTENSION_DIR="$PACKAGE_ROOT/usr/share/gnome-shell/extensions/pardus-yansit@pardus.org.tr"
