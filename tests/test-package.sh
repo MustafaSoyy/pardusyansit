@@ -52,6 +52,8 @@ dpkg-deb --contents "$DEB" > "$CONTENTS_FILE"
 grep -q 'usr/bin/pardus-yansit$' "$CONTENTS_FILE"
 grep -q 'pardus-yansit@pardus.org.tr/extension.js$' "$CONTENTS_FILE"
 grep -q 'org.gnome.NetworkDisplays.desktop$' "$CONTENTS_FILE"
+[[ "$(dpkg-deb --field "$DEB" Version)" == "$VERSION" ]]
+[[ "$(dpkg-deb --field "$DEB" Architecture)" == all ]]
 
 INSTALLED_SIZE="$(du -k "$DEB" | awk '{print $1}')"
 if (( INSTALLED_SIZE > 2048 )); then
